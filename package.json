@@ -1,0 +1,12 @@
+{
+  "name": "royal-ludo-live-server",
+  "version": "1.0.0",
+  "description": "Authoritative Node.js + WebSocket server for Royal Ludo 4-player live multiplayer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
